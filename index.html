@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Knife Hit Pro — Precision One-Touch Arcade Game</title>
+  <meta name="description" content="Knife Hit Pro is a fast, responsive Android arcade knife-throwing game by NexumByte. Time your throws, avoid clashing blades, shatter the log, and climb through stages." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <div class="brand-badge">K</div>
+        <div>KNIFE <span>HIT PRO</span></div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="#features">Features</a>
+        <a href="#how-to-play">How to Play</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="#download" class="nav-cta">Get on Android</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill">ANDROID ARCADE &bull; COM.NEXUMBYTE.KNIFEHITPRO</div>
+          <h1>Aim True. <span>Shatter</span> the Timber.</h1>
+          <p>
+            Experience crisp one-touch knife throwing with razor-sharp collision physics,
+            punchy impact feedback, dynamic rotation patterns, and escalating stages.
+          </p>
+          <div class="hero-actions">
+            <a href="#download" class="btn btn-primary">Download for Android</a>
+            <a href="#features" class="btn btn-outline">Explore Features</a>
+          </div>
+        </div>
+
+        <div class="demo-card">
+          <div class="demo-header">
+            <span id="demoScore">SCORE: 0</span>
+            <span id="demoStatus">TAP TO THROW</span>
+          </div>
+          <canvas id="demoCanvas" width="320" height="360" aria-label="Interactive Knife Hit Pro mini demo"></canvas>
+          <p class="demo-hint">Click or tap the preview above to throw a knife!</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-title">
+          <h2>Built for Pure Arcade Flow</h2>
+          <p>Every throw, impact, and log shatter is tuned for 60 FPS smoothness on Android.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon">&#127919;</div>
+            <h3>Precision Collision Physics</h3>
+            <p>Circular angular collision scaled to blade geometry—hit open wood cleanly and feel every clash with instant spark feedback.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">&#128293;</div>
+            <h3>Streaks &amp; Escalating Stages</h3>
+            <p>Build throw streaks for bonus points while tackling faster spins, direction reversals, and rhythmic speed bursts.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">&#127925;</div>
+            <h3>Crisp Audio &amp; Haptics</h3>
+            <p>Custom impact thuds, metallic clashes, wood-break crunches, and subtle haptic feedback you can toggle anytime.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-to-play">
+      <div class="container">
+        <div class="section-title">
+          <h2>How to Play</h2>
+          <p>Simple to pick up in one second, endlessly rewarding to master.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon">1</div>
+            <h3>Tap to Launch</h3>
+            <p>Tap anywhere on the playfield to launch your knife upward into the spinning wooden target.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">2</div>
+            <h3>Avoid Existing Blades</h3>
+            <p>Time your throws around knives already embedded in the log. Clashing with a blade ends the run.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon">3</div>
+            <h3>Shatter &amp; Advance</h3>
+            <p>Land every required knife to break the log apart, unlock the next stage, or use an optional rewarded revive.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="download">
+      <div class="container">
+        <div class="card" style="text-align:center; padding: 44px 26px;">
+          <h2 style="font-size: 2rem; font-weight: 900; margin-bottom: 10px;">Ready to Play Knife Hit Pro?</h2>
+          <p style="max-width: 560px; margin: 0 auto 24px;">
+            Play offline anytime with automatic local stage saving. Package ID: <code>com.nexumbyte.knifehitpro</code>.
+          </p>
+          <div class="hero-actions" style="justify-content:center;">
+            <a href="privacy-policy.html" class="btn btn-primary">Read Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>&copy; 2026 NexumByte &bull; Knife Hit Pro (<code>com.nexumbyte.knifehitpro</code>)</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
